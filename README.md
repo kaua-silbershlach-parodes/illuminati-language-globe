@@ -4,7 +4,7 @@ A functional template from **A Elite Estrangeira**: an **Elixir server** that de
 
 ## Role in the dark web platform
 
-This globe is the visualization layer of the **Illuminati Dark Web Monitoring** platform. It is loaded with **fictitious dark web test data** — synthetic mentions, leaks, and threat signals by country and language — to test globe rendering, markers, search, sounds, and interactions. No real dark web content is used in testing.
+This globe is the visualization layer of the **Illuminati Dark Web Monitoring** platform. It is loaded with **fictitious dark web test data** — synthetic mentions, leaks, and threat signals by country and language — to test globe rendering, markers, search, sounds, and interactions. No real dark web content is used in testing. This globe is an installable module of the **A Elite Estrangeira Institute** platform and the base for new globe models, such as **Constellation Dark Web**, among 14 models still to be recovered.
 
 ## The server contract
 
