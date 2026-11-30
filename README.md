@@ -2,6 +2,10 @@
 
 A functional template from **A Elite Estrangeira**: an **Elixir server** that decides, a **3D globe** (standalone Language Explorer in WebView2), and **standard file reading** on the BEAM. The C++ host is only the WebView2 frame; content logic lives in Elixir.
 
+## Role in the dark web platform
+
+This globe is the visualization layer of the **Illuminati Dark Web Monitoring** platform. It is loaded with **fictitious dark web test data** — synthetic mentions, leaks, and threat signals by country and language — to test globe rendering, markers, search, sounds, and interactions. No real dark web content is used in testing.
+
 ## The server contract
 
 1. **The client never commands.** The page only sends data (`POST /api/v1/report`).
