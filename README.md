@@ -1,8 +1,8 @@
-# NativeBeam Machinery Template with 3D Language Globe and Streaming Log Engine
+# 3D Language Explorer Globe with Streaming Log Engine and Local Audio
 
 A functional template from **A Elite Estrangeira**: an **Elixir server** that decides, a **3D globe** (standalone Language Explorer in WebView2), and **standard file reading** on the BEAM. The C++ host is only the WebView2 frame; content logic lives in Elixir.
 
-## The Machinery contract
+## The server contract
 
 1. **The client never commands.** The page only sends data (`POST /api/v1/report`).
 2. **The server decides.** Decisions are born in `backend/lib/native_beam/machinery.ex`, function `decide/3`.
