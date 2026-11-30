@@ -1,6 +1,6 @@
 # 3D Language Explorer Globe with Streaming Log Engine and Local Audio
 
-A functional template from **A Elite Estrangeira**: an **Elixir server** that decides, a **3D globe** (standalone Language Explorer in WebView2), and **standard file reading** on the BEAM. The C++ host is only the WebView2 frame; content logic lives in Elixir.
+A functional template from **A Elite Estrangeira**: an **Elixir server** that decides, a **3D globe** (standalone Language Explorer), and **standard file reading** on the BEAM. There is no C++: the desktop shell uses the **machinery-blank-template**, and content logic lives in Elixir.
 
 ## Role in the dark web platform
 
@@ -77,7 +77,7 @@ The server listens only on `127.0.0.1`, ephemeral port, with a per-session UUID 
 ABRIR.cmd
 ```
 
-The script validates the toolchain, compiles if needed, starts the server, waits for the ready file, and opens the interface in WebView2. Closing the window stops the server.
+The script validates the toolchain, compiles if needed, starts the server, waits for the ready file, and opens the interface in the machinery-blank-template shell. Closing the window stops the server.
 
 ## License
 
